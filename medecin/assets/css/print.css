@@ -1,0 +1,35 @@
+*{box-sizing:border-box}
+body{margin:0;background:#e5ecea;font-family:"Segoe UI",Arial,sans-serif;color:#111;line-height:1.5}
+
+.toolbar{display:flex;gap:1rem;align-items:center;flex-wrap:wrap;padding:.8rem 1.5rem;background:#0b5a54;color:#fff}
+.toolbar button{background:#fff;color:#0b5a54;border:0;border-radius:6px;padding:.55rem 1.1rem;font:inherit;font-weight:600;cursor:pointer}
+.toolbar a{color:#fff}
+.toolbar small{opacity:.8}
+
+.page{width:210mm;min-height:297mm;margin:1.5rem auto;padding:18mm;background:#fff;box-shadow:0 2px 12px rgba(0,0,0,.15);display:flex;flex-direction:column}
+
+.doc-head{display:flex;justify-content:space-between;gap:1rem;border-bottom:3px solid #0f766e;padding-bottom:10px;margin-bottom:18px}
+.doc-head h1{margin:0;color:#0f766e;font-size:26px}
+.doc-head p{margin:4px 0 0}
+.doc-head .right{text-align:right;font-size:14px}
+
+h2{font-size:15px;color:#0f766e;border-bottom:1px solid #cfe0dd;padding-bottom:3px;margin:20px 0 8px}
+section p{margin:0}
+.patient table{border-collapse:collapse;width:100%;font-size:14px}
+.patient td{padding:3px 0;vertical-align:top}
+.patient td:first-child{width:35%;color:#555}
+
+.meds{margin:0;padding-left:22px}
+.meds li{padding:3px 0;font-size:15px}
+.instr{margin-top:10px!important;font-style:italic}
+
+.signature{margin-top:auto;padding-top:40px;text-align:right;font-size:14px}
+.signature p:last-child{margin-top:4px;padding-top:60px}
+
+@media print{
+  @page{size:A4;margin:0}
+  body{background:#fff}
+  .no-print{display:none!important}
+  .page{margin:0;box-shadow:none;width:100%;min-height:100vh}
+  *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+}
